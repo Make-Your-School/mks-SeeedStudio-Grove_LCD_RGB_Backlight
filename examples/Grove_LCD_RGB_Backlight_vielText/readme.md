@@ -1,7 +1,5 @@
 # Grove LCD - viel Text
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit dem LCD getestet.
-
 Dieses Beispiel zeigt, wie du viel Text im Arduino speichern kannst. Das braucht etwas mehr Aufwand, da sonst der Arbeits-Speicher des Arduino zu klein ist.
 
 - installiere die Library `Grove_LCD_RGB_Backlight`
