@@ -1,7 +1,5 @@
 # Grove LCD - minimal
 
-> **Hinweis:** dieses Beispiel wurde noch nicht mit dem LCD getestet.
-
 Das Display zeigt einen Text und zählt die Sekunden.
 
 - schließe das Grove LCD an einen der I2C Steckplätze auf dem Grove Shield an
