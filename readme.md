@@ -15,6 +15,8 @@ clone_url: "https://github.com/Make-Your-School/mks-SeeedStudio-Grove_LCD_RGB_Ba
 repo_prefix: "mks"
 repo_part: "Grove_LCD_RGB_Backlight"
 embedded_example_file: "examples/LCD_Bildschirm-minimal/LCD_Bildschirm-minimal.ino"
+arduino_libraries:
+    - 'Grove - LCD RGB Backlight'
 status: 'active'
 difficulty: 'recommend'
 ---
