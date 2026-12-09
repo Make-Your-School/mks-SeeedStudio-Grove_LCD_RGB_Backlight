@@ -22,7 +22,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_LCD_RGB_Backlight_minimal.ino");
+    Serial.println("LCD_Bildschirm-minimal.ino");
 
     // starte das Display: 16 Zeichen und 2 Zeilen
     lcd.begin(16, 2);

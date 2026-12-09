@@ -177,7 +177,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_LCD_RGB_Backlight_vielText.ino");
+    Serial.println("LCD_Bildschirm-vielText.ino");
 
     lcd.begin(16, 2);
     lcd.setRGB(farbeRot, farbeGruen, farbeBlau);
