@@ -1,5 +1,6 @@
 // Beispiel um viel Text auf dem Grove LCD anzuzeigen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_LCD_RGB_Backlight
 
 // Quelle des Textes:
 // https://de.wikisource.org/wiki/Alice_im_Wunderland

@@ -1,5 +1,6 @@
 // minimal Beispiel um das Grove LCD zu benutzen.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_LCD_RGB_Backlight
 
 #include <Wire.h>
 #include "rgb_lcd.h"
